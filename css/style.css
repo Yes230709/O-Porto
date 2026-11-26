@@ -1,0 +1,413 @@
+/* Muda o fundo de todo o site */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #E8DDC8;
+}
+
+/* Cabeçalho onde fica o titulo e o subtitulo */
+header {
+    text-align: center;
+    padding: 10px;
+    font-family: sans-serif;
+    background-color: #4A382C;
+    color: #F5EFE4;
+}
+
+/* Titulo principal */
+header h1 {
+    color: #E8DDC8;
+    font-family: Georgia, serif;
+    margin: 10px;
+    font-size: 32px;
+}
+
+/* Texto que fica embaixo do titulo */
+.subtitulo {
+    text-align: center;
+    color: #E8DDC8;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+/* Parte dos links do menu */
+.barra-navegacao {
+    padding: 10px;
+    background-color: #E8DDC8;
+}
+
+/* Organiza os links para ficarem no centro */
+.barra-navegacao ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 10px;
+    justify-content: center;
+    margin: 0;
+}
+
+/* Como ficam os links */
+.barra-navegacao a {
+    font-size: 15px;
+    color: #4A382C;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Muda a cor quando passa o mouse */
+.barra-navegacao a:hover {
+    color: #B69A75;
+}
+
+/* Espaço da parte principal */
+main {
+    padding: 20px;
+}
+
+/* Organiza as partes do conteudo */
+section {
+    padding: 25px;
+    border-radius: 8px;
+    background-color: #F5EFE4;
+    margin-bottom: 30px;
+}
+
+/* Titulos das partes */
+section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+    color: #4A382C;
+    text-align: center;
+    margin-top: 5px;
+    font-family: Georgia, serif;
+}
+
+/* Subtitulos das seções */
+section h3 {
+    font-size: 20px;
+    color: #4A382C;
+    font-family: Georgia, serif;
+}
+
+/* Coloca imagem e texto um do lado do outro */
+.conteudo-secao {
+    gap: 25px;
+    display: flex;
+    align-items: center;
+}
+
+/* Inverte o lado da imagem */
+.inverter {
+    flex-direction: row-reverse;
+}
+
+/* Espaço das imagens */
+.imagem-secao {
+    width: 45%;
+}
+
+/* Espaço dos textos */
+.texto-secao {
+    width: 55%;
+}
+
+/* Ajusta as imagens */
+figure img {
+    border-radius: 8px;
+    width: 100%;
+}
+
+/* Legenda que fica embaixo das imagens */
+figcaption {
+    text-align: center;
+    font-size: 14px;
+    color: #4A382C;
+    margin-top: 8px;
+}
+
+/* Aparencia dos paragrafos */
+p {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    text-align: justify;
+}
+
+/* Espaço entre os artigos */
+article {
+    margin-bottom: 20px;
+}
+
+/* Links que ficam nos textos */
+.texto-secao a {
+    text-decoration: none;
+    color: #4A382C;
+    font-weight: bold;
+}
+
+/* Muda a cor do link quando passa o mouse */
+.texto-secao a:hover {
+    text-decoration: underline;
+    color: #8B5E3C;
+}
+
+/* Parte lateral com algumas informações */
+aside {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #D6C3A5;
+}
+
+/* Titulo da parte lateral */
+aside h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: #4A382C;
+}
+
+/* Cartão que fica em volta das imagens */
+.card {
+    overflow: hidden;
+    border: 2px solid transparent;
+    background-color: #E8DDC8;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+/* Rodape do site */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #4A382C;
+    color: #F5EFE4;
+}
+
+/* Textos do rodape */
+.rodape {
+    font-size: 14px;
+    color: #F5EFE4;
+    text-align: center;
+}
+
+/* Animações do site estudem meninas as animaões para vcs entenderem ok */
+
+/* Faz as seções aparecerem quando abre o site */
+main section {
+    animation: aparecer 1s ease;
+}
+
+/* Movimento que faz as seções aparecer */
+@keyframes aparecer {
+
+    /* Começa transparente e um pouco pra baixo */
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    /* Volta para o lugar normal */
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Faz a imagem mudar mais devagar */
+.card img {
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Aumenta a imagem quando passo o mouse */
+.card img:hover {
+    opacity: 0.85;
+    transform: scale(1.04);
+}
+
+/* Faz os links mudarem de forma suave */
+.barra-navegacao a {
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+}
+
+/* Muda a cor e levanta o link */
+.barra-navegacao a:hover {
+    transform: translateY(-3px);
+    color: #B69A75;
+}
+
+/* Prepara o titulo para receber uma linha */
+main section h2 {
+    position: relative;
+}
+
+/* Linha que aparece embaixo dos titulos */
+main section h2::after {
+    width: 0;
+    content: "";
+    height: 2px;
+    display: block;
+    background-color: #4A382C;
+    transition: width 0.5s ease;
+    margin: 8px auto 0;
+}
+
+/* Faz a linha aumentar quando passa o mouse */
+main section h2:hover::after {
+    width: 60%;
+}
+
+/* Faz os cartões terem uma borda quando passa o mouse */
+.card {
+    transition: box-shadow 0.4s ease, border 0.4s ease;
+}
+
+/* Muda a borda e coloca uma sombra */
+.card:hover {
+    box-shadow: 0 5px 15px #8A755A;
+    border: 2px solid #4A382C;
+}
+
+/* Faz uma mudança nos paragrafos quando passa o mouse */
+main section p {
+    padding-left: 8px;
+    border-left: 3px solid transparent;
+    transition: background-color 0.4s ease, border-color 0.4s ease;
+}
+
+/* Muda o fundo e a borda do paragrafo */
+main section p:hover {
+    background-color: #E0CEB3;
+    border-left: 3px solid #8A6545;
+}
+
+/* Deixa os links prontos para aparecer uma linha */
+.barra-navegacao a {
+    position: relative;
+}
+
+/* Cria a linha embaixo dos links */
+.barra-navegacao a::after {
+    height: 2px;
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 0;
+    bottom: -5px;
+    background-color: #B69A75;
+    transition: width 0.3s ease;
+}
+
+/* Faz a linha aparecer quando passa o mouse */
+.barra-navegacao a:hover::after {
+    width: 100%;
+}
+
+/* Faz a legenda mudar suavemente */
+figcaption {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Muda a cor e levanta a legenda */
+figure:hover figcaption {
+    transform: translateY(-3px);
+    color: #8A6545;
+}
+
+/* Quando passa o mouse em uma imagem as outras ficam mais apagadas */
+main:has(.card img:hover) .card img:not(:hover) {
+    opacity: 0.55;
+}
+
+/* Deixa a imagem que estou passando o mouse maior */
+.card img:hover {
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+/* Ajusta o site para telas menores como celular */
+@media (max-width: 768px) {
+
+    /* Coloca a imagem e o texto um embaixo do outro */
+    .conteudo-secao,
+    .conteudo-secao.inverter {
+        flex-direction: column;
+    }
+
+    /* A imagem ocupa o espaço todo */
+    .imagem-secao {
+        width: 100%;
+    }
+
+    /* O texto ocupa o espaço todo */
+    .texto-secao {
+        width: 100%;
+    }
+
+    /* Diminui o titulo para celular */
+    header h1 {
+        font-size: 25px;
+    }
+
+    /* Diminui o espaço da pagina */
+    main {
+        padding: 10px;
+    }
+
+    /* Diminui o espaço das seções */
+    section {
+        padding: 15px;
+    }
+
+    /* Diminui o espaço entre os links */
+    .barra-navegacao ul {
+        gap: 12px;
+    }
+}
+
+/* Respeita quem prefere utilizar menos animações no site */
+@media (prefers-reduced-motion: reduce) {
+
+    /* Desativa os movimentos e as transições para essas pessoas */
+    main section,
+    .card img,
+    .barra-navegacao a,
+    main section h2::after,
+    #condicoes article,
+    aside {
+        transition: none;
+        animation: none;
+    }
+}
+
+
+
+/*
+ANIMAÇÕES DO SITE:
+
+Coloquei algumas animações no meu site para deixar ele mais bonito.
+Usei efeitos para as partes aparecerem aos poucos, as imagens aumentarem
+quando passo o mouse, os links mudarem de cor e subirem um pouco.
+
+Também coloquei linhas embaixo dos titulos e dos links, efeitos nos
+cartões, nas legendas e nos paragrafos.
+
+Usei o @keyframes para fazer a animação de entrada e o transition
+para deixar os movimentos mais suaves.
+
+Também coloquei uma parte para diminuir as animações para quem
+prefere ver o site com menos movimentos.
+
+FONTES QUE USEI PARA PESQUISAR AS ANIMAÇÕES:
+
+- MDN Web Docs - Animações CSS:
+https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Animations
+
+- MDN Web Docs - Transições CSS:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transitions/Using
+
+- MDN Web Docs - prefers-reduced-motion:
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion
+*/
